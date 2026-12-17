@@ -2,6 +2,8 @@
 
 NR eJournal is a multi-platform journal with separate projects for Angular web, Windows WPF, and Android (phone and tablet), backed by a shared Python API.
 
+Current release: **5.1.5**.
+
 ## Projects
 
 | Directory | Project |
@@ -45,6 +47,19 @@ Open the localhost URL printed by Angular CLI. The web API URL defaults to `http
 * **Android:** Open `android/` in Android Studio with the Android SDK and Gradle support installed. Run on a phone or tablet emulator/device. Set the API base URL as documented in its README.
 
 The Windows project requires the Windows Desktop .NET workload. The Android project requires Android Studio/SDK; those toolchains are not assumed to be installed in every development environment.
+
+### Windows installer
+
+On a Windows build machine with the .NET 9 SDK and Inno Setup 6 installed, run:
+
+```powershell
+cd windows
+.\Build-Installer.ps1
+```
+
+This publishes a self-contained, single-file x64 WPF app and creates `windows/publish/installer/NR-eJournal-Setup-5.1.5-x64.exe`. The installer includes the runtime and EULA, asks for agreement, allows a custom destination, creates a Start Menu shortcut, and offers an optional desktop shortcut. It can run without network access or a separately installed .NET runtime. Re-running the same version replaces app files (repair); installing an older version automatically uninstalls the registered previous version first. User session data under Local AppData is kept. Newer installed versions cannot be downgraded by this installer. Windows installation and uninstallation require administrator approval.
+
+The generated installer contains the self-contained Windows publish. `ISCC.exe` from Inno Setup 6 is required only to build the installer, not to install or uninstall it.
 
 ## Data and session notes
 
