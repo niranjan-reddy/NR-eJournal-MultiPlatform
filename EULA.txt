@@ -1,0 +1,101 @@
+NR eJournal for Windows - End User License Agreement
+
+PLEASE READ THIS AGREEMENT BEFORE INSTALLING OR USING THE SOFTWARE. By
+installing, copying, or using NR eJournal for Windows (the "Software"), you
+agree to this Agreement. If you do not agree, do not install or use it.
+
+1. License
+
+Subject to this Agreement, the copyright holder grants you a revocable,
+limited, non-exclusive, non-transferable license to install and use the
+Software for personal, non-commercial purposes. You may not sell, rent,
+lease, sublicense, or commercially exploit the Software without separate
+written permission. You may not remove copyright or license notices.
+
+2. Ownership and third-party components
+
+The Software is licensed, not sold. The copyright holder retains all rights
+not expressly granted. Third-party components and cloud services are governed
+by their own licenses and terms. This Agreement does not grant rights to any
+cloud provider account, API, trademark, or service.
+
+3. User data and cloud services
+
+You are responsible for your journal content, attachments, passwords,
+recovery methods, and backups. The Software may store data on your device and,
+if configured, transmit it to a cloud drive you select. Cloud availability,
+security, retention, access controls, and data loss are subject to that
+provider's terms and practices. The copyright holder does not operate or
+control those services and is not responsible for their acts, outages,
+changes, deletion, or loss of data. Do not use the Software as your sole
+record or backup of important information.
+
+4. Privacy and security
+
+You are responsible for reviewing the permissions requested by the Software
+and your selected provider, protecting your device and accounts, and
+maintaining backups. No software or storage method is guaranteed to be
+completely secure. Do not enter information you are not authorized to store.
+
+5. Acceptable use
+
+You may not use the Software unlawfully, infringe another person's rights,
+interfere with a service, or attempt to circumvent security or access
+controls. You are responsible for compliance with applicable laws and
+provider terms.
+
+6. Disclaimer of warranties
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, AVAILABILITY,
+SECURITY, AND THAT DEFECTS WILL BE CORRECTED. THE COPYRIGHT HOLDER DOES NOT
+WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, COMPATIBLE WITH
+ANY PARTICULAR DEVICE OR SERVICE, OR THAT DATA WILL BE PRESERVED OR
+SYNCHRONIZED.
+
+7. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS,
+REVENUE, DATA, GOODWILL, OR BUSINESS, ARISING OUT OF OR RELATED TO THE
+SOFTWARE OR THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY. TO THE
+MAXIMUM EXTENT PERMITTED BY LAW, THE TOTAL LIABILITY OF THE COPYRIGHT HOLDER
+AND CONTRIBUTORS FOR ALL CLAIMS WILL NOT EXCEED THE AMOUNT YOU PAID, IF ANY,
+FOR THE SOFTWARE. Some jurisdictions do not allow certain exclusions or
+limitations; those provisions apply only to the extent permitted by law.
+
+8. Indemnification
+
+To the extent permitted by applicable law, you are responsible for claims
+arising from your unlawful use of the Software, your content, or your breach
+of this Agreement. Nothing in this clause requires you to indemnify a party
+for that party's own unlawful conduct.
+
+9. Termination
+
+This license terminates automatically if you materially breach this
+Agreement. Upon termination, stop using and remove the Software. Sections
+concerning ownership, disclaimers, limitations, and accrued obligations
+survive termination.
+
+10. General
+
+This Agreement is the entire agreement about the Software license and
+supersedes prior statements on that subject. If a provision is unenforceable,
+the remaining provisions remain effective. No waiver is effective unless in
+writing. Mandatory consumer rights are not waived. Governing law and venue
+must be completed by the distributor with advice from qualified counsel:
+
+Governing law: [INSERT JURISDICTION]
+Venue: [INSERT COURTS / VENUE]
+
+11. Contact
+
+Copyright holder / licensor: [INSERT LEGAL NAME]
+Contact: [INSERT CONTACT DETAILS]
+
+This template does not guarantee legal protection. Obtain legal review and
+complete the bracketed fields before distributing the Windows application.

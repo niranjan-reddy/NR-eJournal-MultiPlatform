@@ -1,0 +1,35 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+api/*.db
+
+# Android / Gradle
+.gradle/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE and local secrets
+.vscode/
+*.user
+*.suo
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.env.local
+.env
+!.env.example
